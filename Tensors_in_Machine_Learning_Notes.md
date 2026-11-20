@@ -122,7 +122,7 @@
 | **Size** | Total number of elements | Shape `(3,4,5)` → 60 elements |
 
 ### Why GPU Matters for Tensors:
-- Tensors can be moved to **GPU** for **parallel computation**
+- Tensors can be moved to **GPU** for **parallel computation** purposes
 - A GPU can process thousands of tensor elements simultaneously
 - This is why deep learning needs powerful GPUs
 
