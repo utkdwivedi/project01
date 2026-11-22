@@ -39,7 +39,7 @@ export namespace visitors {
      *
      * Other normalizations are:
      * - Visitors of virtual types are wrapped, so that they are only visited when their dynamic check passes
-     * - `enter` and `exit` functions are wrapped in arrays, to ease merging of visitors
+     * - `enter` and `exit` functions are wrapped in arrays, to ease merging of visitors,
      */
     function explode<S = unknown>(
         visitor: Visitor<S>,
